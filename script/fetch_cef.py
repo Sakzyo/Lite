@@ -9,8 +9,8 @@ import tempfile
 from sdk_support import digest, download, extract_tar, installation_lock, recover, replace_directory, valid_receipt, write_receipt
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-VERSION = '156.0.26+g8ea0c73+chromium-156.0.8078.88'
-DIGESTS = {'macosarm64': 'ca4fafe7a9c52d9f28200bb8713971a9662b891c', 'macosx64': 'f0f47aa3cdefa7eea54f2e8c6e73c68b4db125f3'}
+VERSION = '158.0.7+g8900448+chromium-158.0.8127.108'
+DIGESTS = {'macosarm64': '065a3f6ef3b792f634a000043e66904435a40b9f', 'macosx64': '7bbdda4e68b311ad5b62aa163b64e3afbfd870c1'}
 
 
 def sdk_matches(directory, arch):
